@@ -1,0 +1,188 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.kaushalyakarnataka"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <uses-feature
+13-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:6:5-88
+14        android:name="android.hardware.telephony"
+14-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:6:19-60
+15        android:required="false" />
+15-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:6:61-85
+16
+17    <permission
+17-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.kaushalyakarnataka.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.kaushalyakarnataka.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:8:5-57:19
+24        android:allowBackup="true"
+24-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:9:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.12.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4835cc8df8ed6b986697c53af2c3f9dd\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@mipmap/ic_launcher"
+28-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:10:9-43
+29        android:label="Kaushalya Karnataka"
+29-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:11:9-44
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:12:9-54
+31        android:supportsRtl="true"
+31-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:13:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.KaushalyaKarnataka" >
+33-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:14:9-56
+34        <activity
+34-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:17:9-24:20
+35            android:name="com.example.kaushalyakarnataka.ui.SplashActivity"
+35-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:18:13-46
+36            android:exported="true" >
+36-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:19:13-36
+37            <intent-filter>
+37-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:20:13-23:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:21:17-69
+38-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:21:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:22:17-77
+40-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:22:27-74
+41            </intent-filter>
+42        </activity>
+43        <activity
+43-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:26:9-28:40
+44            android:name="com.example.kaushalyakarnataka.ui.LoginActivity"
+44-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:27:13-45
+45            android:exported="false" />
+45-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:28:13-37
+46        <activity
+46-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:30:9-32:40
+47            android:name="com.example.kaushalyakarnataka.ui.MainActivity"
+47-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:31:13-44
+48            android:exported="false" />
+48-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:32:13-37
+49        <activity
+49-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:34:9-36:40
+50            android:name="com.example.kaushalyakarnataka.ui.RegisterActivity"
+50-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:35:13-48
+51            android:exported="false" />
+51-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:36:13-37
+52        <activity
+52-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:38:9-40:40
+53            android:name="com.example.kaushalyakarnataka.ui.WorkerDetailActivity"
+53-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:39:13-52
+54            android:exported="false" />
+54-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:40:13-37
+55        <activity
+55-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:42:9-44:40
+56            android:name="com.example.kaushalyakarnataka.ui.AddServiceActivity"
+56-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:43:13-50
+57            android:exported="false" />
+57-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:44:13-37
+58        <activity
+58-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:46:9-48:40
+59            android:name="com.example.kaushalyakarnataka.ui.PortfolioActivity"
+59-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:47:13-49
+60            android:exported="false" />
+60-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:48:13-37
+61        <activity
+61-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:50:9-52:40
+62            android:name="com.example.kaushalyakarnataka.ui.ProfileActivity"
+62-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:51:13-47
+63            android:exported="false" />
+63-->C:\Users\l\.antigravity\KaushalyaKarnataka\app\src\main\AndroidManifest.xml:52:13-37
+64
+65        <provider
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+67            android:authorities="com.example.kaushalyakarnataka.androidx-startup"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\l\.gradle\caches\9.0.0\transforms\5aba801ae8263ad6c6b107adc4778ead\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\l\.gradle\caches\9.0.0\transforms\52a556aa481ad330ca2bb6f9d74f3aa4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\l\.gradle\caches\9.0.0\transforms\52a556aa481ad330ca2bb6f9d74f3aa4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\l\.gradle\caches\9.0.0\transforms\52a556aa481ad330ca2bb6f9d74f3aa4\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+77                android:value="androidx.startup" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+78        </provider>
+79
+80        <service
+80-->[androidx.room:room-runtime:2.6.1] C:\Users\l\.gradle\caches\9.0.0\transforms\eeb0641b365e9225a28d566239e91bd2\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+81            android:name="androidx.room.MultiInstanceInvalidationService"
+81-->[androidx.room:room-runtime:2.6.1] C:\Users\l\.gradle\caches\9.0.0\transforms\eeb0641b365e9225a28d566239e91bd2\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+82            android:directBootAware="true"
+82-->[androidx.room:room-runtime:2.6.1] C:\Users\l\.gradle\caches\9.0.0\transforms\eeb0641b365e9225a28d566239e91bd2\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+83            android:exported="false" />
+83-->[androidx.room:room-runtime:2.6.1] C:\Users\l\.gradle\caches\9.0.0\transforms\eeb0641b365e9225a28d566239e91bd2\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\l\.gradle\caches\9.0.0\transforms\4402e2079b11dcc1679d12739aa49951\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>

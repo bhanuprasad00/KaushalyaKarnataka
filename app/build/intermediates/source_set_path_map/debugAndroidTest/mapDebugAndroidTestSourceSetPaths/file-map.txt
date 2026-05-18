@@ -1,0 +1,7 @@
+com.example.kaushalyakarnataka.test.app-androidTest-0 C:\Users\l\.antigravity\KaushalyaKarnataka\app\build\generated\res\resValues\androidTest\debug
+com.example.kaushalyakarnataka.test.app-updated_navigation_xml-1 C:\Users\l\.antigravity\KaushalyaKarnataka\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.kaushalyakarnataka.test.app-mergeDebugAndroidTestResources-2 C:\Users\l\.antigravity\KaushalyaKarnataka\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.kaushalyakarnataka.test.app-mergeDebugAndroidTestResources-3 C:\Users\l\.antigravity\KaushalyaKarnataka\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.kaushalyakarnataka.test.app-debugAndroidTest-4 C:\Users\l\.antigravity\KaushalyaKarnataka\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.example.kaushalyakarnataka.test.app-jetified-annotation-experimental-1.3.0-5 C:\Users\l\.gradle\caches\9.0.0\transforms\4b9bd2261d9199dfc68bce019a1461d3\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.kaushalyakarnataka.test.app-jetified-core-1.5.0-6 C:\Users\l\.gradle\caches\9.0.0\transforms\85888c52df1777a2e083ffdb45258bd0\transformed\jetified-core-1.5.0\res

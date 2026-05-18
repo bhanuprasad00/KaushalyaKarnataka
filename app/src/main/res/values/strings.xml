@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Kaushalya Karnataka</string>
+    <string name="search_hint">Search by skill (e.g. Plumber)</string>
+    <string name="register_worker">Register New Worker</string>
+    <string name="name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="skill_hint">Skill (Electrician, Plumber, etc.)</string>
+    <string name="price_hint">Service Price (₹)</string>
+    <string name="save_worker">Save Worker</string>
+    <string name="pick_image">Pick Profile Image</string>
+    <string name="call">Call</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="add_service">Add Service</string>
+    <string name="hire_me">Hire Me</string>
+    <string name="feedback">Feedback</string>
+
+</resources>
